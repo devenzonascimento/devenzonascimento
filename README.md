@@ -7,6 +7,8 @@
 
 ### Prazer, Enzo
 
+Desenvolvedor backend em São Paulo. C#/.NET e TypeScript no dia a dia, com sistemas em tempo real, observabilidade e integrações.
+
 Meu trabalho é resolver problema com código. Na prática, a parte difícil quase nunca é o código — é entender o problema, escolher o que ignorar e saber quando parar.
 
 #### Como eu ataco um problema
@@ -27,8 +29,8 @@ Sistemas transacionais de verdade: idempotência, filas, consistência entre ser
 
 #### Aqui no GitHub
 
-**[polls-api](https://github.com/devenzonascimento/polls-api)** — .NET 8, JWT, Redis, OpenSearch, Hangfire e FluentMigrator. `docker compose up` e já dá para votar.
-**[poc-open-telemetry](https://github.com/devenzonascimento/poc-open-telemetry)** — .NET 10 + EF Core + OpenTelemetry + Aspire. Meu laboratório de observabilidade.
+- **[polls-api](https://github.com/devenzonascimento/polls-api)** — .NET 8, JWT, Redis, OpenSearch, Hangfire e FluentMigrator. `docker compose up` e já dá para votar.
+- **[poc-open-telemetry](https://github.com/devenzonascimento/poc-open-telemetry)** — .NET 10 + EF Core + OpenTelemetry + Aspire. Meu laboratório de observabilidade.
 
 #### Stack
 
