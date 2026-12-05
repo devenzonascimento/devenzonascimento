@@ -27,6 +27,10 @@ Meu trabalho é resolver problema com código. Na prática, a parte difícil qua
 
 Sistemas transacionais de verdade: idempotência, filas, consistência entre serviços. É o próximo degrau, e é onde eu quero gastar o próximo ano.
 
+#### Fora do expediente
+
+Maratona de programação: 12º lugar na 2ª fase do Interfatecs, em trio. E o TCC foi um app de viagem em grupo — .NET 10, PostgreSQL, Valkey, SignalR e React 19 na AWS, em repositório privado.
+
 #### Aqui no GitHub
 
 - **[polls-api](https://github.com/devenzonascimento/polls-api)** — .NET 8, JWT, Redis, OpenSearch, Hangfire e FluentMigrator. `docker compose up` e já dá para votar.
