@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Enzo Nascimento — Desenvolvedor Backend .NET e TypeScript">
+  <rect width="1200" height="240" fill="#f6f8fa"/>
+  <text x="1120" y="238" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="200" font-weight="700" fill="#0f172a" opacity="0.04" text-anchor="end">EN</text>
+  <rect x="80" y="58" width="52" height="4" rx="2" fill="#2f81f7"/>
+  <text x="80" y="126" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#0f172a">Enzo Nascimento</text>
+  <text x="82" y="170" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#475569">Desenvolvedor Backend · C#/.NET · TypeScript</text>
+  <text x="82" y="204" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">github.com/devenzonascimento</text>
+</svg>
